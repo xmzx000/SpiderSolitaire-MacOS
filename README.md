@@ -4,6 +4,10 @@
 
 支持 macOS 12 及以上版本，适用于搭载 Intel 处理器或 Apple 芯片的 Mac。
 
+**[下载最新版（DMG / ZIP）](https://github.com/xmzx000/SpiderSolitaire-MacOS/releases/latest)** · 打开 DMG，将「蜘蛛纸牌」拖入「应用程序」文件夹即可安装。
+
+![中级双色牌局，蓝色牌桌上排列着十列黑桃和红心纸牌](docs/screenshots/gameplay.jpg)
+
 ## 玩法
 
 每局使用两副牌，共 104 张，分为 10 列。将同一花色的牌从 K 到 A 依次排好，游戏会自动将整组牌收至左下角。收齐 8 组即可获胜。
@@ -12,6 +16,10 @@
 - **发牌**：点击右下角的牌堆，给每列补一张牌。每局可以补牌 5 轮，发牌前需要先填满所有空列。
 - **提示**：连续点击“提示”，可依次查看当前所有合法移动。提示框会标出目标位置。
 - **计分**：每局从 500 分开始。每次移牌或发牌扣 1 分，每收齐一组加 100 分。撤销时退回操作前的分数，再扣 10 分。
+
+| 新开一局 · 选择难度 | 玩法指南 · 查看图解 |
+| :---: | :---: |
+| [![单色、双色和四色难度选择](docs/screenshots/new-game.jpg)](docs/screenshots/new-game.jpg) | [![玩法指南中的开局发牌图解](docs/screenshots/help.jpg)](docs/screenshots/help.jpg) |
 
 ## 个性化与战绩
 
